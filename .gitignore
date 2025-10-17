@@ -1,0 +1,32 @@
+# Build artifacts
+dist/
+
+# Go build cache and module cache
+.cache/
+go.sum
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Binary files (if accidentally placed in root)
+spa-serve
